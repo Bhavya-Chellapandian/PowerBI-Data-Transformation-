@@ -89,6 +89,9 @@ Created relationships between:
 * Orders ↔ Order Details
 * Order Details ↔ Sales Target
 
+<img width="677" height="357" alt="Screenshot 2026-06-30 153029" src="https://github.com/user-attachments/assets/4b2a1c65-cee6-4754-8784-148bbcf78ae0" />
+
+
 Designed an optimized relational data model for reporting.
 
 Key Learning Outcomes
